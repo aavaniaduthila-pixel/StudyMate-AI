@@ -151,7 +151,7 @@ StudyMate-AI/
 
 ## 🌐 Live Demo
 
-**Application:** Add your deployed Render URL here.
+**Application:** https://studymate-ai-kzx9.onrender.com/
 
 **Source Code:** Add your GitHub repository URL here.
 
