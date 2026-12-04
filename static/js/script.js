@@ -26,6 +26,25 @@ function displayText(id, text) {
     element.style.whiteSpace = "pre-wrap";
 }
 
+function renderMath(element) {
+    if (!element) return;
+
+    const typeset = () => {
+        if (!window.MathJax || !window.MathJax.typesetPromise) return;
+
+        window.MathJax.typesetClear([element]);
+
+        window.MathJax.typesetPromise([element])
+            .catch(error => console.error("Math rendering error:", error));
+    };
+
+    if (window.MathJax && window.MathJax.startup) {
+        window.MathJax.startup.promise.then(typeset);
+    } else {
+        typeset();
+    }
+}
+
 // ==========================================
 // API REQUEST
 // ==========================================
@@ -288,6 +307,7 @@ async function askQuestion(event) {
 
         if (bubble) {
             bubble.textContent = data.answer || data.response;
+            renderMath(bubble);
         }
 
     } catch (error) {
@@ -330,6 +350,7 @@ async function generateSummary() {
         });
 
         displayText("summaryResult", data.summary);
+        renderMath(getElement("summaryResult"));
 
     } catch (error) {
         displayText(
@@ -493,6 +514,7 @@ function displayQuizQuestion() {
 
     navigation.appendChild(next);
     container.appendChild(navigation);
+    renderMath(container);
 }
 
 // ==========================================
