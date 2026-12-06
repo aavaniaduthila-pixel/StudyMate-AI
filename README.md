@@ -175,4 +175,10 @@ By combining document processing with generative AI, the application provides st
 
 ---
 
+## Known Limitations
+
+- **PDF Re-upload:** Currently, users may need to upload the PDF again when switching between features such as Summarization, Ask AI, and Quiz Generation.
+- **Internet Connection:** An active internet connection is required to access the AI-powered features.
+- **AI Response Limitations:** Generated summaries, answers, and quizzes may occasionally contain inaccuracies. Users should verify important information against the original study material.
+
 **StudyMate AI – Making Learning Smarter, Simpler, and More Interactive.** 📚
