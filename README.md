@@ -75,7 +75,7 @@ Instead of manually going through lengthy study materials, students can upload t
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aavaniaduthila-pixel/StudyMate-AI
 cd StudyMate-AI
 ```
 
@@ -151,9 +151,8 @@ StudyMate-AI/
 
 ## 🌐 Live Demo
 
-**Application:** Add your deployed Render URL here.
-
-**Source Code:** Add your GitHub repository URL here.
+**Application:** https://studymate-ai-kzx9.onrender.com
+**Source Code:** https://github.com/aavaniaduthila-pixel/StudyMate-AI
 
 ---
 
